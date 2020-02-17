@@ -1,4 +1,4 @@
-**FIRST MEETING SUMMARY (2-5-20):**
+# **FIRST MEETING SUMMARY (2-5-20):**
 
 _Harrison Inocencio_
 
@@ -21,3 +21,23 @@ Additional info:
 
 _Going Forward:_
 In the immediate future we will focus on planning and mapping out our milestones onto the calendar. By the end of this process we should have a goal set for every week or two weeks ahead of time.
+
+# **MEETING FOR PROJECT PLAN (2-14-20):**
+
+_Luke Ritchie_
+
+Tentative roles that we discussed at the meeting. This is obviously all subject to change, especially if people have preferences or desired learning opportunities. I think everyone is open for whatever and nothing will be too difficult to learn or implement as far as I can tell, so it might even be possible we all work on each portion if we divide work well and pair program.
+
+## _Backend:_
+
+Ben, Tyler: database communication and data modeling 
+
+Luke: HTTP endpoints and API structure
+
+## _Frontend:_
+
+Morgan: front end structure and API connections
+
+Harrison: Front end styling and structure, data management
+
+Rob: Front end styling, graphs, and calculations
