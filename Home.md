@@ -1,1 +1,4 @@
 Welcome to the CS499-devblog wiki!
+
+This is the developer wiki for CS499-001 Team E,
+assigned to Don Fishback's ODDS Probability Calculator.
