@@ -1,11 +1,30 @@
 # ODDS Calculation Website Test Plan
 
 ## Unit Testing
+Unit Tests will be required for each:
+- Calculation route
+- API Home route
+- Logger Function
+- DB Wrapper function
+- Frontend wrapper function
+- Frontend Form submissions
 
 ## Integration Testing
+Integration tests will be implemented on the following architecture components:
+- DB Wrapper -> API
+- Logger -> API
+- Frontend Wrapper -> Frontend Form
 
 ## System Testing
-
+- System testing will be done on the server, calculating the time each calculation takes to determine how many users can be maintained at once. API should be able to efficiently support more than 30 users. 
+- The frontend will be tested on all Chrome-based browsers and Firefox. Both browsers should be supported.
 ## User Experience Testing
+UX testing will be left to the Fishback team to approve.
 
 ## Acceptance Metrics
+- All Unit Tests pass
+- >50% Code coverage on backend
+- All Integration tests pass
+- All system tests pass
+- User Experience/Design is approved 
+
