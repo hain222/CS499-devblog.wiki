@@ -17,5 +17,5 @@ This document will walk through setting up the ODDS Calculator application.
 `cd uksp2020b\BackEnd`
 `pip install -r requirements.txt`
 
-4. Run the server
+4. Run the server.
 `flask run`
