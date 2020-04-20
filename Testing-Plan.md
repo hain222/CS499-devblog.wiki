@@ -14,6 +14,8 @@ Integration tests will be implemented on the following architecture components:
 - DB Wrapper -> API
 - Logger -> API
 - Frontend Wrapper -> Frontend Form
+- Frontend Wrapper can query API
+- DB Wrapper can connect to Database
 
 ## System Testing
 - System testing will be done on the server, calculating the time each calculation takes to determine how many users can be maintained at once. API should be able to efficiently support more than 30 users. 
