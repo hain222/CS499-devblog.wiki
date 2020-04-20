@@ -7,8 +7,9 @@ Welcome to the readme for the ODDS Calculator's backend. This contains informati
 ## Routes
 #### Database
 - **'/database'** checks the status of the database connection
-- **'/log/<date>'** returns all logs recorded on that day in a string format
+- **'/log/(date)'** returns all logs recorded on that day in a string format
 - **'/logger'** returns status of the logger (on/off)
 - **'/togglelogger'** toggles the status of the logger
 #### Calculations
 Visit **'/calculations/'** for further help on routes pertaining to calculations
+
