@@ -11,3 +11,7 @@ The logger class has the logic required to write to log files and create new one
 
 ### DB Wrapper
 The Database Wrapper contains all the logic for querying the ODDS database and returning necessary information to the ODDS calculations. 
+
+## Quality of Life Additions
+- The API will 404 to a help page that returns necessary information about API routes
+- 
