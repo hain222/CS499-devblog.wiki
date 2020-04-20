@@ -1,119 +1,79 @@
-# Calculations
-This file contains information pertinent to the blueprint containing all routes for calculating probabilities and distributions for the frontend. It contains a basic overview of how each route works, how it can be accessed, what types of calls it accepts, and how it communicates with the database.
+# Database Wrapper
+This file contains information pertinent to the database wrapper, which contains the functions which access the ODDS database and makes queries. It contains a basic overview of how each function works, how it can be used, and what types of information it returns.
 
 #
 
-## Home Route
+## Lognormal Distribution
 ### Input
-- Anything (does not process input)
-### Requirements
-- None
-### Outputs
-- This Readme
+- No user input is required
 
-### Calling the route
-#### Endpoint: '/calculations/'
-#### Method: any
-#### Database calls
-None
+### Requirements
+- Ticker symbol
+- Target date
+
+### Outputs
+- Ticker price
+- Ticker volatility
+
+#### Function operation
+When the lognormal_dist function is called from the database_wrapper.py file, one database query is made. It requires two parameters to run the query - a ticker symbol and a date. The query is designed to only output one result. This result will contain a few things about the stock on the date specified, including the ticker price as well as the ticker volatility. This information is collected from the query, and is then returned out of the function in an array.
+
 #### Data returned
-This readme
+Data format: `[ticker_price, ticker_volatility]`
 
 #
 
-## Normal Distribution
+## Options Based Pricing
 ### Input
-- Ticker
-- Target Price
-- Current Date - Target Date
+- No user input is required
 
 ### Requirements
-- Current Stock Price
-- Volatility
-- Trading Days in date range
+- Ticker symbol
+- Target date
+- Expiry date
 
 ### Outputs
-- Probabilities of being below/above target price and its probability distribution
+- Ticker price
+- Ticker option prices
 
-### Calling the route
-#### Endpoint: '/calculations/normal'
-#### Method: Post
-Data format: 
-`{"ticker": "string",
-  "target_price": int,
-  "current_date": "string",
-  "target_date": "string"}`
-
-#### Database calls
-Uses ticker to access current stock price and current volatility
+#### Function operation
+This function takes three parameters. The first would be the ticker symbol which we are interested in collecting information on. The second is the current date, or alternatively a target date which a user would want to be used instead to see information on. The third and final parameter is the expiry date. The sql query in this section is able to collect many rows of ticker price information for the database wrapper to process and return. Once we process the returned rows and collect the stock price and option price, we return this information.
 
 #### Data returned
-Data format: `{'current_price': double, 'price_curve': doubles array, 'target_prices': doubles array, 'cummulative_normal': doubles array}`
+Data format: `[ticker_price, ticker_option_price]`
 
 #
 
-## Option Prices
+## Options Based Delta
 ### Input
-- Ticker
-- Target Price
-- Current Date - Target Date / Option-Expiration Date
+- No user input is required
 
 ### Requirements
-- Current Stock Price
-- Option Prices for the Entered Expiry
-  
+- 
 
 ### Outputs
-- Current Price
-- Probability of falling below
-- Probability of rising above
-- Cummulative probability of percent changes in stock prices
+- 
 
-### Calling the route
-#### Endpoint: 'calculations/option_price'
-#### Method: Post
-Data format: 
-`{"ticker": "string",
-  "target_price": int,
-  "current_date": "string",
-  "target_date": "string"}`
-
-#### Database calls
-Uses ticker to access current stock price and option prices for entered expiry
+#### Function operation
+explain what it does
 
 #### Data returned
-Data format: `{'current_price': double, 'above_probability': double, 'below_probability': double, 'probability_curve': doubles array}`
+Data format: `[]`
 
 #
 
-## Option Delta
+## Exceed Target Price
 ### Input
-- Ticker
-- Target Price
-- Current Date - Target Date / Option-Expiration Date
+- No user input is required
 
 ### Requirements
-- Current Stock Price
-- Option Deltas for the Entered Expiry
-  
+- 
 
 ### Outputs
-- Current Price
-- Probability of falling below
-- Probability of rising above
-- Cummulative probability of percent changes in stock prices
+- 
 
-### Calling the route
-#### Endpoint: 'calculations/option_delta'
-#### Method: Post
-Data format: 
-`{"ticker": "string",
-  "target_price": int,
-  "current_date": "string",
-  "target_date": "string"}`
-
-#### Database calls
-Uses ticker to access current stock price and option deltas for entered expiry
+#### Function operation
+explain what it does
 
 #### Data returned
-Data format: `{'current_price': double, 'above_probability': double, 'below_probability': double, 'probability_curve': doubles array}`
+Data format: `[]`
