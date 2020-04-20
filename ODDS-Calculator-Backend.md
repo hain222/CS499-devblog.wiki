@@ -11,5 +11,6 @@ Welcome to the readme for the ODDS Calculator's backend. This contains informati
 - **'/logger'** returns status of the logger (on/off)
 - **'/togglelogger'** toggles the status of the logger
 #### Calculations
-Visit **'/calculations/'** for further help on routes pertaining to calculations
+Visit **'/calculations/'** or https://github.com/hain222/CS499-devblog/wiki/ODDS-Calculator-API-Calculation-Routes
+for further help on routes pertaining to calculations
 
