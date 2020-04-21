@@ -46,34 +46,44 @@ Data format: `[ticker_price, ticker_option_price]`
 
 ## Options Based Delta
 ### Input
-- No user input is required
+- Ticker
+- Target Price
+- Current Date -Target/Option-Expiration Date
 
 ### Requirements
-- 
+- Current Stock Price
+- Options Deltas for the Entered Expiry
 
 ### Outputs
-- 
+- Probability Below
+- Probability Above
 
 #### Function operation
-explain what it does
+This function takes three parameters. The first would be the ticker symbol which we are interested in collecting information on. The second is the current date, or alternatively a target date which a user would want to be used instead to see information on. The third and final parameter is the expiry date. The sql query in this section is able to collect many rows of ticker price information for the database wrapper to process and return. Once we process the returned rows and collect the stock price and option price, we return this information. Results will show Probability Above and Below.
 
 #### Data returned
-Data format: `[]`
+Data format: `[ticker_price, ticker_option_price]`
 
-#
 
 ## Exceed Target Price
 ### Input
-- No user input is required
-
+- Ticker
+- Target Price
+- Volatility
+- Current Date - Target Date
 ### Requirements
-- 
+- Current Stock Price
+- Trading Days
+- Split Adjusted Historical Stock Data > Observation Count + Trading Days
 
 ### Outputs
-- 
+- Probability ever going below Target
+- Probability never going below Target
 
 #### Function operation
-explain what it does
+This function takes five parameters. The first would be the ticker symbol which we are interested in collecting information on. The second is the current date, or alternatively a target date which a user would want to be used instead to see information on. The third parameter is the expiry date. The sql query in this section is able to collect many rows of ticker price information for the database wrapper to process and return. The fourth is Observation Count for how many days we want to see probability for. The final input is chart preference which can be described as 
+adjusting curve by mean or by assuming mean of 0.
+Once we process the returned rows and collect the stock price and option price, we return this information.
 
 #### Data returned
-Data format: `[]`
+Data format: `[ticker_price, ticker_option_price]`
