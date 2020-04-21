@@ -8,4 +8,5 @@ Word Count:
 4. 541 words
 5. 118 words
 Total as of April 20 1,484
-Coding Words -  
+6. 342 words from DEV BLOG WRAPPER
+7. Coding Words -  
