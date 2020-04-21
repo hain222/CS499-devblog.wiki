@@ -27,9 +27,17 @@ Unit Tests will be required for each:
 - Properly formats the results and returns the results
 
 #### Frontend Wrapper functions
+- Properly formats inputs for backend
+- Properly sends information to backend for calculations
+
 
 #### Frontend Form Submissions
+- Links direct to the correct calculation page
+- Properly displays graphs for results
 
+#### Frontend Input Acceptance
+- Accepts admissible inputs to be wrapped
+- Properly handles inadmissible inputs with error messages
 
 ## Integration Testing
 Integration tests will be implemented on the following architecture components:
