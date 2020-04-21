@@ -49,7 +49,9 @@ Data format:
 Uses ticker to access current stock price and current volatility
 
 #### Data returned
-Data format: `{'current_price': double, 'price_curve': doubles array, 'target_prices': doubles array, 'cummulative_normal': doubles array}`
+Data format: `{'current_price': double, 'price_curve': doubles array, 'target_prices': doubles array, 'cummulative_normal': doubles array}`  
+
+Optional data returned: `{'error': boolean, 'error_contents': string}`
 
 #
 
