@@ -5,6 +5,6 @@ assigned to Don Fishback's ODDS Probability Calculator.
 
 ## User Manual
 
-Front-end:
+Front-end: https://github.com/hain222/CS499-devblog/wiki/Installation-Information
 
 Backend: https://github.com/hain222/CS499-devblog/wiki/ODDS-Calculator-Backend
