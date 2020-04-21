@@ -8,6 +8,27 @@ Unit Tests will be required for each:
 - DB Wrapper function
 - Frontend wrapper function
 - Frontend Form submissions
+#### Calculation Routes
+- processes request data correctly
+- calls DB wrapper correctly
+- properly formats return data
+
+#### API Home Routes
+- returns properly formatted data
+- handles 404 errors
+
+#### Logger functions
+- each function outputs properly formatted input
+
+#### DB Wrapper functions
+- Properly calls the database connection
+- Passes formatted sql statements to database connection
+- Properly formats the results and returns the results
+
+#### Frontend Wrapper functions
+
+#### Frontend Form Submissions
+
 
 ## Integration Testing
 Integration tests will be implemented on the following architecture components:
