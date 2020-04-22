@@ -52,11 +52,11 @@ Rob: Front end styling, graphs, and calculations
 
 ### Topics
 - **Current Progress Report**
-- **Work still needed
-- Problems encountered
-- Presentation Review
-- Test Plan
-- Final Presentation preparation**
+- **Work still needed**
+- **Problems encountered**
+- **Presentation Review**
+- **Test Plan**
+- **Final Presentation preparation**
 
 #### Current Progress Report
 - API lognormal is implemented
