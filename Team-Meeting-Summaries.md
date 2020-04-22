@@ -41,3 +41,57 @@ Morgan: front end structure and API connections
 Harrison: Front end styling and structure, data management
 
 Rob: Front end styling, graphs, and calculations
+
+## Coding Assignment Retrospective Meeting (4-22-2020)
+#### Attendees
+- Luke Ritchie: Host
+- Ben Fugate
+- Tyler Dishman
+- Morgan Martin
+- Robert Wheaton
+
+### Topics
+- Current Progress Report
+- Work still needed
+- Problems encountered
+- Presentation Review
+- Test Plan
+- Final Presentation preparation
+
+#### Current Progress Report
+- API lognormal is implemented
+- API is ready for frontend connection
+- Frontend uses local mock data
+- Frontend is ready for backend connection
+- DB Wrapper connected to proper database now, troubleshooting queries
+- Exceeding Target Price has been cut according to James
+
+#### Work Still Needed
+- Axios connections to API
+- Price Options/Delta
+- Cleanup Codebase
+- Comment Code
+- Write Tests
+
+#### Problems Encountered
+- Incorrect DB information
+- Code complexity
+- Query formatting
+- Datetime conversions
+
+#### Presentation Review
+- Too much review of architecture
+- Needs better justification for why our project is important
+- Demo should include backend for final presentation
+- Better flow of speakers, we should rehearse
+
+#### Test Plan
+- Write unit tests for major functions
+- Make sure code is clean and readable
+- 'Manual' Integration tests
+
+#### Final Presentation Preparation
+- Meeting Saturday at 3PM for integration/merge
+- Determine time to rehearse final presentation
+- Add Postman API demo
+
