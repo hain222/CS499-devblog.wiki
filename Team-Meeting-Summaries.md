@@ -42,7 +42,7 @@ Harrison: Front end styling and structure, data management
 
 Rob: Front end styling, graphs, and calculations
 
-## Coding Assignment Retrospective Meeting (4-22-2020)
+# **CODING ASSIGNMENT RETROSPECTIVE (4-22-20):** 
 #### Attendees
 - Luke Ritchie: Host
 - Ben Fugate
