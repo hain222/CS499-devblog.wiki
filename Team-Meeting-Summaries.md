@@ -51,12 +51,12 @@ Rob: Front end styling, graphs, and calculations
 - Robert Wheaton
 
 ### Topics
-- Current Progress Report
-- Work still needed
+- **Current Progress Report**
+- **Work still needed
 - Problems encountered
 - Presentation Review
 - Test Plan
-- Final Presentation preparation
+- Final Presentation preparation**
 
 #### Current Progress Report
 - API lognormal is implemented
