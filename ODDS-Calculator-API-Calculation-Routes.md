@@ -85,7 +85,9 @@ Data format:
 Uses ticker to access current stock price and option prices for entered expiry
 
 #### Data returned
-Data format: `{'current_price': double, 'above_probability': double, 'below_probability': double, 'probability_curve': doubles array}`
+Data format: `{'current_price': double, 'above_probability': double, 'below_probability': double, 'probability_curve': doubles array, 'x_axis': doubles array, 'options_price': doubles array}`
+
+Optional data returned: `{'error': boolean, 'error_contents': string}`
 
 #
 
@@ -119,4 +121,6 @@ Data format:
 Uses ticker to access current stock price and option deltas for entered expiry
 
 #### Data returned
-Data format: `{'current_price': double, 'above_probability': double, 'below_probability': double, 'probability_curve': doubles array}`
+Data format: `{'current_price': double, 'above_probability': double, 'below_probability': double, 'probability_curve': doubles array, 'x_axis': doubles array, 'options_delta': doubles array}`
+
+Optional data returned: `{'error': boolean, 'error_contents': string}`
