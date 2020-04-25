@@ -14,4 +14,3 @@ The Database Wrapper contains all the logic for querying the ODDS database and r
 
 ## Quality of Life Additions
 - The API will 404 to a help page that returns necessary information about API routes
-- 
