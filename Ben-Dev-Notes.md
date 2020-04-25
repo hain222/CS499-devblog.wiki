@@ -8,8 +8,6 @@ Word counts
 * Configuration management and Github: 356
 * Senior survey: 1407
 * This page: 250
-* Code: TBD
-* Presentations make up the rest of my word count
 
 Database Wrapper Queries 4-18-2020
 I reached out to James and Brian regarding SQL queries to get the following items...
