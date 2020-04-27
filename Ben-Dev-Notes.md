@@ -29,3 +29,6 @@ The options based delta function is very similar. It calls a very similar query 
 The only change that could be made right now is that the query that is used to get the current_stock_price could be moved to its own function, but at the same time that could also require another ping so its also worth considering just leaving everything as it is in their own statements and letting them run sequentially.
 
 Now the only part left should be connecting the front end to the back end API, so that the results shown on the front end reflect true data from the database.
+
+4-27-2020
+One more edit was made to the database wrapper. The options based pricing and options based delta functions returned the price of the options in a list like they were supposed to, but they did not return the true current price of the stock on that day. To get around this issue, the log normal query returns the current price on the date provided, so this query was just used twice more in these two functions. This way the price can still be gotten, and we don't have to write any new huge queries that could potentially break what is otherwise a functioning query statement. With this edit in place, the API doesn't even need to send any extra parameters - the wrapper can use the information it already has to execute this query and return the current price.
