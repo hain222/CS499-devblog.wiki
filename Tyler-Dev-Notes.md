@@ -9,4 +9,4 @@ Word Count:
 5. 118 words
 Total as of April 20 1,484
 6. 342 words from DEV DB WRAPPER
-7. Coding Words -  
+7. Coding Words -  86 lines of code, 8 comments
