@@ -10,5 +10,5 @@ Word Count:
 6. Total as of April, 20th: 1,545/4500
 6. 342 words from DEV DB WRAPPER
 7. Coding Words -  86 lines of code, 8 comments
-8. Testing Document - 138 words
-9. Total as of April 29th: 2,111/4500
+8. Testing Document - 238 words
+9. Total as of April 29th: 2,211/4500
